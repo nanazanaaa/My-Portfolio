@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title> FAMILY </title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+ :root {
+      --maroon: #6e2d2d;
+      --maroon-dark: #582222;
+      --cream-bg: #f6e7d8;
+      --cream-card: #edd9c7;
+      --accent-tan: #b88b76;
+    }
+
+- {box-sizing: border-box;}
+
+body {
+ font-family: "Times New Roman", Georgia, Serif;
+ background-color: #4f5537;
+ margin: 0%;
+}
+
+.topnav {
+  overflow: auto;
+  background-color: #401616;
+}
+
+.topnav a {
+  float: left;
+  color: white; 
+  text-align: center;
+  padding: 14px 16px;
+  font-size: 17px;
+  text-decoration: none;
+}
+
+.topnav a.split {
+  color: white;
+  float: right;
+}
+
+.navbar {
+  width: 100%;
+  background-color: #5b2525;
+  overflow: auto;
+}
+
+.navbar a {
+  float: left;
+  padding: 12px;
+  color: white;
+  text-decoration: none;
+  font-size: 17px;
+  width: 18.4%; /* Four links of equal widths */
+  text-align: center;
+}
+
+.navbar a:hover {
+  background-color: #6e2d2d;
+}
+
+.container {
+  position: relative;
+  text-align: center;
+  color: white;
+  font-size: 30px;
+}
+
+.container img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  display: block;
+}
+
+.centered {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: "Playfair Display";
+  letter-spacing: 5px;
+}
+
+.family-note-box {
+  max-width: 720px;
+  margin: 15px auto 25px auto;
+  padding: 16px 22px;
+  background-color: var(--cream-card);
+  border: 1.5px solid var(--maroon);
+  border-radius: 12px;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.family-note-box p {
+  margin: 0;
+  font-size: 17px;
+  line-height: 1.6;
+  color: #2b1414;
+}
+
+/* 6 Family Fade-In Overlay Cards */
+.family-grid {
+  max-width: 1000px;
+  margin: 25px auto 45px auto;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  box-sizing: border-box;
+}
+
+.family-card {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  border-radius: 10px;
+  border: 1.5px solid var(--maroon);
+  box-sizing: border-box;
+}
+
+.family-card .image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.family-card .overlay {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 100%;
+  width: 100%;
+  opacity: 0;
+  transition: .5s ease;
+  background-color: #762727;
+}
+
+.family-card:hover .overlay {
+  opacity: 1;
+}
+
+.family-card .text {
+  color: white;
+  font-size: 20px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  -webkit-transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  transform: translate(-50%, -50%);
+  text-align: center;
+  width: 85%;
+}
+
+@media screen and (max-width: 800px) {
+  .family-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media screen and (max-width: 500px) {
+  .family-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+footer {
+  background-color: #401616;
+  padding: 10px;
+  text-align: center;
+  color: white;
+}
+</style>
+</head>
+
+<body>
+    <div class="topnav">
+        <a href="homepage.html"> MY PORTFOLIO </a>
+        <a href="homepage.html" class="split"> HOME </a>
+    </div>
+
+    <div class="container" id="home">
+        <img src="Images/Header2.jpeg" alt="Header">
+        <div class="centered">
+            <h1><em>Welcome To My Website</em></h1>
+            <p><u><strong>IMD 318: Introduction to Web Content Management</strong></u></p>
+                                  </div>
+    </div>
+
+    <div class="navbar">
+      <a href="aboutme.html">About Me</a> 
+      <a href="education.html">Education</a> 
+      <a href="experience.html">Experience</a> 
+      <a href="family.html">Family</a>
+      <a href="gallery.html">Gallery</a>
+    </div>
+    <br>
+
+    <h2 style="font-family: Verdana, Geneva, Tahoma, sans-serif; text-align: center; color: aliceblue;">My Family</h2>
+    <br>
+    <hr>
+    <br>
+
+    <div class="family-note-box">
+      <p>Family is one of the most important parts of my life. They are always there to give me love, support and encouragement throughout my journey. Each of them holds a special place in my heart and has helped shape who I am today.</p>
+    </div>
+
+    <div class="family-grid">
+      <div class="family-card">
+        <img src="Images/ayah.jpg" alt="Father" class="image">
+        <div class="overlay">
+          <div class="text">Father</div>
+        </div>
+      </div>
+
+      <div class="family-card">
+        <img src="Images/mak.jpg" alt="Mother" class="image">
+        <div class="overlay">
+          <div class="text">Mother</div>
+        </div>
+      </div>
+
+      <div class="family-card">
+        <img src="Images/myself(2).jpeg" alt="First daughter (me)" class="image">
+        <div class="overlay">
+          <div class="text">Me</div>
+        </div>
+      </div>
+
+      <div class="family-card">
+        <img src="Images/Qihah.jpg" alt="Second daughter" class="image">
+        <div class="overlay">
+          <div class="text">Second daughter</div>
+        </div>
+      </div>
+
+      <div class="family-card">
+        <img src="Images/Farhah.jpg" alt="Third daughter" class="image">
+        <div class="overlay">
+          <div class="text">Third daughter</div>
+        </div>
+      </div>
+
+      <div class="family-card">
+        <img src="Images/Azhad.jpg" alt="Fourth child" class="image">
+        <div class="overlay">
+          <div class="text">Son</div>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+        <p>Created and maintained by Aqilah Farzana A.K.A Nana</p>
+        <p>© 2026 Aqilah Farzana. All Rights Reserved.</p>
+        <p id="visit-datetime"></p>
+    </footer>
+
+<script>
+  const now = new Date();
+  const formattedDate = now.toLocaleDateString("en-MY", {
+    weekday: "long",
+    year: "numeric",
+    month: "long",
+    day: "numeric"
+  });
+  const formattedTime = now.toLocaleTimeString("en-MY", {
+    hour: "2-digit",
+    minute: "2-digit",
+    second: "2-digit"
+  });
+  document.getElementById("visit-datetime").textContent =
+    "Visited on: " + formattedDate + " | " + formattedTime;
+</script>
+
+</body>
+</html>

@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title> EDUCATION </title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+html {
+  scroll-behavior: smooth;
+}
+
+- {box-sizing: border-box;}
+
+body {
+ font-family: "Times New Roman", Georgia, Serif;
+ background-color: #4f5537;
+ margin: 0%;
+}
+
+.topnav {
+  overflow: auto;
+  background-color: #401616;
+}
+
+.topnav a {
+  float: left;
+  color: white; 
+  text-align: center;
+  padding: 14px 16px;
+  font-size: 17px;
+  text-decoration: none;
+}
+
+.topnav a.split {
+  color: white;
+  float: right;
+}
+
+.navbar {
+  width: 100%;
+  background-color: #5b2525;
+  overflow: auto;
+}
+
+.navbar a {
+  float: left;
+  padding: 12px;
+  color: white;
+  text-decoration: none;
+  font-size: 17px;
+  width: 18.4%; /* Four links of equal widths */
+  text-align: center;
+}
+
+.navbar a:hover {
+  background-color: #6e2d2d;
+}
+
+.container {
+  position: relative;
+  text-align: center;
+  color: white;
+  font-size: 30px;
+}
+
+.container img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  display: block;
+}
+
+.centered {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  letter-spacing: 5px;
+}
+
+.timeline {
+  position: relative;
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.timeline::after {
+  content: '';
+  position: absolute;
+  width: 6px;
+  background-color: #730217;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  margin-left: -3px;
+}
+
+/* Container around content */
+.timeline-container {
+  padding: 10px 40px;
+  position: relative;
+  background-color: inherit;
+  width: 50%;
+  box-sizing: border-box;
+}
+
+/* The circles on the timeline */
+.timeline-container::after {
+  content: '';
+  position: absolute;
+  width: 25px;
+  height: 25px;
+  right: -17px;
+  background-color: #A60530;
+  border: 4px solid #d9b0b7;
+  top: 15px;
+  border-radius: 50%;
+  z-index: 1;
+  box-sizing: border-box;
+}
+
+/* Place the container to the left */
+.timeline-left {
+  left: 0;
+}
+
+/* Place the container to the right */
+.timeline-right {
+  left: 50%;
+}
+
+/* Add arrows to the left container (pointing right) */
+.timeline-left::before {
+  content: " ";
+  height: 0;
+  position: absolute;
+  top: 22px;
+  width: 0;
+  z-index: 1;
+  right: 30px;
+  border: medium solid #590212;
+  border-width: 10px 0 10px 10px;
+  border-color: transparent transparent transparent #590212;
+}
+
+/* Add arrows to the right container (pointing left) */
+.timeline-right::before {
+  content: " ";
+  height: 0;
+  position: absolute;
+  top: 22px;
+  width: 0;
+  z-index: 1;
+  left: 30px;
+  border: medium solid #590212;
+  border-width: 10px 10px 10px 0;
+  border-color: transparent #590212;
+}
+
+/* Fix the circle for containers on the right side */
+.timeline-right::after {
+  left: -16px;
+}
+
+/* The actual content */
+.content {
+  padding: 20px 30px;
+  background-color: #A66666;
+  color: #ffffff;
+  position: relative;
+  border-radius: 6px;
+}
+
+.content h2,
+.content h3,
+.content p,
+.content ol,
+.content li,
+.content dl,
+.content dt,
+.content dd {
+  color: #ffffff;
+}
+
+/* Academic Results Table */
+.results-section {
+  max-width: 900px;
+  margin: 25px auto 25px auto;
+  padding: 22px;
+  background-color: #edd9c7;
+  border: 1.5px solid #6e2d2d;
+  border-radius: 10px;
+  box-sizing: border-box;
+}
+
+.results-section h3 {
+  text-align: center;
+  margin-top: 0;
+  margin-bottom: 16px;
+  color: #401616;
+  letter-spacing: 3px;
+}
+
+.results-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #f6e7d8;
+  font-size: 16px;
+}
+
+.results-table th,
+.results-table td {
+  border: 1.5px solid #6e2d2d;
+  padding: 12px 15px;
+  text-align: center;
+}
+
+.results-table th {
+  background-color: #5b2525;
+  color: #ffffff;
+  letter-spacing: 1.5px;
+}
+
+.results-table tr:nth-child(even) {
+  background-color: #edd9c7;
+}
+
+.results-table tr:hover {
+  background-color: #e4c8b0;
+}
+
+/* Back to Top Button */
+.back-to-top-wrap {
+  text-align: center;
+  margin: 10px auto 40px auto;
+}
+
+.back-to-top-btn {
+  display: inline-block;
+  padding: 12px 24px;
+  background-color: #6e2d2d;
+  color: #ffffff;
+  text-decoration: none;
+  border: 1.5px solid #edd9c7;
+  border-radius: 8px;
+  font-size: 16px;
+  letter-spacing: 1px;
+  transition: 0.25s ease;
+}
+
+.back-to-top-btn:hover {
+  background-color: #401616;
+  color: #f6e7d8;
+}
+
+/* Media queries - Responsive timeline on screens less than 600px wide */
+@media screen and (max-width: 600px) {
+  /* Place the timeline to the left */
+  .timeline::after {
+    left: 31px;
+  }
+
+  /* Full-width containers */
+  .timeline-container {
+    width: 100%;
+    padding-left: 70px;
+    padding-right: 25px;
+  }
+
+  /* Make sure that all arrows are pointing leftwards */
+  .timeline-container::before {
+    left: 60px;
+    border: medium solid white;
+    border-width: 10px 10px 10px 0;
+    border-color: transparent white transparent transparent;
+  }
+
+  /* Make sure all circles are at the same spot */
+  .timeline-left::after, .timeline-right::after {
+    left: 15px;
+  }
+
+  /* Make all right containers behave like the left ones */
+  .timeline-right {
+    left: 0%;
+  }
+
+  .results-section {
+    margin: 20px 15px 25px 15px;
+    padding: 14px;
+    overflow-x: auto;
+  }
+}
+
+footer {
+  background-color: #401616;
+  padding: 10px;
+  text-align: center;
+  color: white;
+}
+</style>
+</head>
+
+<body id="top">
+    <div class="topnav">
+        <a href="homepage.html"> MY PORTFOLIO </a>
+        <a href="homepage.html" class="split"> HOME </a>
+    </div>
+
+    <div class="container" id="home">
+        <img src="Images/Header2.jpeg" alt="Header">
+        <div class="centered">
+            <h1><em>Welcome To My Website</em></h1>
+            <p><u><strong>IMD 318: Introduction to Web Content Management</strong></u></p>
+                                  </div>
+    </div>
+
+    <div class="navbar">
+      <a href="aboutme.html">About Me</a> 
+      <a href="education.html">Education</a> 
+      <a href="experience.html">Experience</a> 
+      <a href="family.html">Family</a>
+      <a href="gallery.html">Gallery</a>
+    </div>
+    <br>
+
+    <h2 style="font-family: Verdana, Geneva, Tahoma, sans-serif; text-align: center; color: aliceblue;"> My Education Journey </h2>
+    <br>
+    <hr>
+    <br>
+
+    <div class="timeline">
+  <div class="timeline-container timeline-right">
+    <div class="content">
+      <h2>2013 - 2018</h2>
+      <h3>Primary School</h3>
+      <ol>
+        <li>Sekolah Kebangsaan Kebun Baharu (SKKB)</li><br>
+        <li>Sekolah Rendah Agama Kebun Baharu (SRAKB)</li>
+      </ol>
+    </div>
+  </div>
+  <div class="timeline-container timeline-left">
+    <div class="content">
+      <h2>2019 - 2023</h2>
+      <h3>Secondary School</h3>
+      <dl>
+        <dt>Sekolah Menengah Kebangsaan Jenjarom</dt><br>
+        <dd>- Form 4–5: Physics, Chemistry and Computer Science</dd>
+      </dl>
+    </div>
+  </div>
+  <div class="timeline-container timeline-right">
+    <div class="content">
+      <h2>2024 - 2027</h2>
+      <h3>Diploma Education</h3>
+      <dl>
+        <dt>Universiti Teknologi MARA (UiTM), Segamat Campus</dt><br>
+        <dd>- Diploma in Information Management</dd>
+      </dl>
+    </div>
+  </div>
+</div><br>
+
+    <div class="results-section">
+      <h3>Academic Results</h3>
+      <table class="results-table">
+        <tr>
+          <th>Year</th>
+          <th>Level / Examination</th>
+          <th>Institution</th>
+          <th>Result / Achievement</th>
+        </tr>
+        <tr>
+          <td>2018</td>
+          <td>  
+            <ul>
+              <li>UPSR</li>
+              <li>UPKK</li>
+            </ul>
+          </td>
+          <td>
+            <ul> 
+              <li>SK Kebun Baharu</li>
+              <li>SRA Kebun Baharu</li>
+            </ul> 
+          </td>
+          <td>
+            <ul>  
+              <li>4A 1B 1C</li>
+              <li>Mumtaz</li>
+            </ul>
+          </td>
+        </tr>
+        <tr>
+          <td>2023</td>
+          <td>SPM</td>
+          <td>SMK Jenjarom</td>
+          <td>4A 2B 2C</td>
+        </tr>
+        <tr>
+          <td>2024 - 2027</td>
+          <td>Diploma in Information Management</td>
+          <td>UiTM Segamat Campus</td>
+          <td>Dean's List (CGPA: 3.75)</td>
+        </tr>
+      </table>
+    </div>
+
+    <div class="back-to-top-wrap">
+      <a href="#top" class="back-to-top-btn">Back to Top ↑</a>
+    </div>
+
+    <footer>
+        <p>Created and maintained by Aqilah Farzana A.K.A Nana</p>
+        <p>© 2026 Aqilah Farzana. All Rights Reserved.</p>
+        <p id="visit-datetime"></p>
+    </footer>
+
+<script>
+  const now = new Date();
+  const formattedDate = now.toLocaleDateString("en-MY", {
+    weekday: "long",
+    year: "numeric",
+    month: "long",
+    day: "numeric"
+  });
+  const formattedTime = now.toLocaleTimeString("en-MY", {
+    hour: "2-digit",
+    minute: "2-digit",
+    second: "2-digit"
+  });
+  document.getElementById("visit-datetime").textContent =
+    "Visited on: " + formattedDate + " | " + formattedTime;
+</script>
+
+</body>
+</html>

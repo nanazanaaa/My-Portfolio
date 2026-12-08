@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title> ABOUT ME </title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+:root {
+      --maroon: #6e2d2d;
+      --maroon-dark: #582222;
+      --cream-bg: #f6e7d8;
+      --cream-card: #edd9c7;
+      --accent-tan: #b88b76;
+    }
+
+- {box-sizing: border-box;}
+
+body {
+ font-family: "Times New Roman", Georgia, Serif;
+ background-color: #4f5537;
+ margin: 0%;
+ min-height: 100vh;
+ display: flex;
+ flex-direction: column;
+}
+
+.topnav {
+  overflow: auto;
+  background-color: #401616;
+}
+
+.topnav a {
+  float: left;
+  color: white; 
+  text-align: center;
+  padding: 14px 16px;
+  font-size: 17px;
+  text-decoration: none;
+}
+
+.topnav a.split {
+  color: white;
+  float: right;
+}
+
+.navbar {
+  width: 100%;
+  background-color: #5b2525;
+  overflow: auto;
+}
+
+.navbar a {
+  float: left;
+  padding: 12px;
+  color: white;
+  text-decoration: none;
+  font-size: 17px;
+  width: 18.4%; /* Four links of equal widths */
+  text-align: center;
+}
+
+.navbar a:link,
+.navbar a:visited,
+.navbar a:active {
+  color: white;
+  text-decoration: none;
+}
+
+.navbar a:hover {
+  background-color: #6e2d2d;
+  color: white;
+  text-decoration: none;
+}
+
+.topnav a:link,
+.topnav a:visited,
+.topnav a:hover,
+.topnav a:active {
+  color: white;
+  text-decoration: none;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  letter-spacing: 5px;
+}
+
+.container {
+  position: relative;
+  text-align: center;
+  color: white;
+  font-size: 30px;
+}
+
+.container img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  display: block;
+}
+
+.centered {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.aboutme-wrapper {
+  max-width: 900px;
+  width: 100%;
+  margin: 0 auto 35px auto;
+  padding: 0 20px;
+  box-sizing: border-box;
+}
+
+.about-grid {
+  display: flex;
+  gap: 20px;
+  align-items: stretch;
+  margin-bottom: 20px;
+}
+
+.biodata-box {
+  flex: 1.4;
+  background-color: var(--cream-card);
+  border: 1.5px solid var(--maroon);
+  padding: 18px 22px;
+  box-sizing: border-box;
+}
+
+.biodata-box h3 {
+  margin-top: 0;
+  text-align: center;
+  letter-spacing: 2px;
+}
+
+.biodata-box ul {
+  margin: 0;
+  padding-left: 24px;
+}
+
+.biodata-box li::marker {
+  content: "♥ ";
+  color: var(--maroon);
+  font-size: 18px;
+}
+
+.biodata-box li h4 {
+  margin: 8px 0;
+  letter-spacing: 1px;
+  font-weight: normal;
+}
+
+.imagemap-box {
+  background-color: var(--cream-card);
+  border: 1.5px solid var(--maroon);
+  padding: 18px 20px;
+  margin-bottom: 20px;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.imagemap-box h3 {
+  margin-top: 0;
+  margin-bottom: 8px;
+  letter-spacing: 2px;
+}
+
+.imagemap-box p {
+  margin-top: 0;
+  margin-bottom: 12px;
+}
+
+.imagemap-box img {
+  max-width: 100%;
+  height: auto;
+  border: 1px solid var(--maroon);
+}
+
+.side-stack {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.side-box {
+  flex: 1;
+  background-color: var(--cream-card);
+  border: 1.5px solid var(--maroon);
+  padding: 16px 20px;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.side-box h3 {
+  margin-top: 0;
+  margin-bottom: 10px;
+  letter-spacing: 2px;
+}
+
+.connect-box {
+  background-color: var(--cream-card);
+  border: 1.5px solid var(--maroon);
+  padding: 18px 20px;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.connect-box h3 {
+  margin-top: 0;
+  margin-bottom: 15px;
+  letter-spacing: 2px;
+}
+
+.connect-items {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.connect-item {
+  flex: 1;
+  min-width: 140px;
+  text-align: center;
+}
+
+.connect-item img {
+  width: 70px;
+  height: 70px;
+  object-fit: cover;
+  display: block;
+  margin: 0 auto 8px auto;
+  border: 1px solid var(--maroon);
+}
+
+.connect-item p {
+  margin: 4px 0 0 0;
+  font-size: 16px;
+}
+
+@media (max-width: 700px) {
+  .about-grid {
+    flex-direction: column;
+  }
+}
+
+.connect-item a:link {
+  color: black;
+  background-color: transparent;
+  text-decoration: none;
+}
+.connect-item a:visited {
+  color: #6e2d2d;
+  background-color: transparent;
+  text-decoration: none;
+}
+.connect-item a:hover {
+  color: red;
+  background-color: transparent;
+  text-decoration: underline;
+}
+.connect-item a:active {
+  color: pink;
+  background-color: transparent;
+  text-decoration: underline;
+}
+
+footer {
+  background-color: #401616;
+  padding: 10px;
+  text-align: center;
+  color: white;
+  margin-top: auto;
+}
+
+footer a:link,
+footer a:visited,
+footer a:hover,
+footer a:active {
+  color: #f6e7d8;
+}
+</style>
+</head>
+
+<body>
+    <div class="topnav">
+        <a href="homepage.html"> MY PORTFOLIO </a>
+        <a href="homepage.html" class="split"> HOME </a>
+    </div>
+
+    <div class="container" id="home">
+        <img src="Images/Header2.jpeg" alt="Header">
+        <div class="centered">
+            <h1><em>Welcome To My Website</em></h1>
+            <p><u><strong>IMD 318: Introduction to Web Content Management</strong></u></p>
+                                  </div>
+    </div>
+
+    <div class="navbar">
+      <a href="aboutme.html">About Me</a> 
+      <a href="education.html">Education</a> 
+      <a href="experience.html">Experience</a> 
+      <a href="family.html">Family</a>
+      <a href="gallery.html">Gallery</a>
+    </div>
+    <br>
+
+    <h2 style="font-family: Verdana, Geneva, Tahoma, sans-serif; text-align: center; color: aliceblue;"> ABOUT ME </h2>
+    <br>
+
+    <div class="aboutme-wrapper">
+        <div class="about-grid">
+            <div class="biodata-box">
+                <h3>Biodata</h3>
+                <hr>
+                <br>
+                <ul>
+                    <li><h4>Name: Nur Aqilah Farzana</h4></li><br>
+                    <li><h4>Date Of Birth: 23 December 20**</h4></li><br>
+                    <li><h4>Nationality: Malaysian</h4></li><br>
+                    <li><h4>Hobbies: Journaling and playing video games</h4></li><br>
+                    <li><h4>Favourite Food: smoked beef fried rice and Pasta</h4></li><br>
+                    <li><h4>Favourite colour: Maroon</h4></li>
+                </ul>
+            </div>
+
+            <div class="side-stack">
+                <div class="side-box">
+                    <h3>Favourite song</h3>
+                    <hr>
+                    <audio controls>
+                      <source src="C:\Users\USER\Downloads\Afgan - Sadis (Official Music Video).ogg" type="a\udio/ogg">
+                      <source src="C:\Users\USER\Downloads\Afgan - Sadis (Official Music Video).mp3" type="audio/mpeg">
+                      Your browser does not support the audio element.
+                    </audio>
+                    <hr class="song-divider">
+                    <p>Music Credit: <b>Sadis</b> by <b>Afgan</b><br>
+                       All rights belong to the respective owners.</p>
+                </div>
+
+                <div class="side-box">
+                  <br>
+                    <h3>"The scariest moment is always just before you start."</h3>
+                    <p>- Stephen King -</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="imagemap-box">
+            <h3><em>Places To Travel!</em></h3>
+            <hr>
+            <br>
+            <p>Switzerland is one of my wishlist places to travel in the future.<br>
+               (Please click on the Switzerland flag)</p>
+            <br>
+            <img src="Images/Switzerland.webp" alt="Travel" usemap="#Switzerland" width="463" height="260">
+            <map name="Switzerland">
+              <area shape="rect" coords="305, 126, 230, 83" alt="Switzerland" href="https://www.myswitzerland.com/en-my/">
+            </map>
+        </div>
+
+        <div class="connect-box">
+            <h3>Let's Connect with me!</h3>
+            <br>
+            <div class="connect-items">
+                <div class="connect-item">
+                    <img src="Images/tiktok icon.png" alt="TikTok">
+                    <a href="https://www.tiktok.com/en/" target="_blank">TikTok</a>
+                </div>
+
+                <div class="connect-item">
+                    <img src="Images/instagram icon.jpg" alt="Instagram">
+                    <a href="https://www.instagram.com/" target="_blank">Instagram</a>
+                </div>
+
+                <div class="connect-item">
+                    <img src="Images/email icon.png" alt="Email">
+                    <a href="https://myaccount.google.com/email" target="_blank">Email</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>Created and maintained by Aqilah Farzana A.K.A Nana</p>
+        <p>© 2026 Aqilah Farzana. All Rights Reserved.</p>
+        <p id="visit-datetime"></p>
+    </footer>
+
+<script>
+  const now = new Date();
+  const formattedDate = now.toLocaleDateString("en-MY", {
+    weekday: "long",
+    year: "numeric",
+    month: "long",
+    day: "numeric"
+  });
+  const formattedTime = now.toLocaleTimeString("en-MY", {
+    hour: "2-digit",
+    minute: "2-digit",
+    second: "2-digit"
+  });
+  document.getElementById("visit-datetime").textContent =
+    "Visited on: " + formattedDate + " | " + formattedTime;
+</script>
+
+</body>
+</html>
